@@ -1,19 +1,18 @@
 project: 
   type: website
-
+  
 website:
-  title: "Your_Name - Data Science Portfolio"
+  title: "Cassandra Naife - Data Science Portfolio"
   favicon: Images/favicon.png
   back-to-top-navigation: true
-  repo-url: https://github.com/username/username.github.io
-  #repo-actions: [issue] #if you want to allow others to report issues on your site uncomment this line
+  repo-url: https://github.com/cassandranaife/cassandranaife.github.io
 
-  page-footer: 
+  page-footer:
     border: true
-    left: "Your_Name 2024©"
-    right: 
-      - icon: linkedin
-        href: Your_LinkedIn_URL
+    left: "© 2026 Cassandra Naife"
+    right:
+      - icon: github
+        href: https://github.com/cassandranaife
 
   navbar:
     background: primary
