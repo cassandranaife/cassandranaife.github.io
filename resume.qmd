@@ -1,91 +1,93 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: "Cassandra Naife | Resume"
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
 
-<div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-<!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
-| <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
-</div>
+# Cassandra Naife
 
+Data Science Student | Aspiring Data Analyst
 
-## Currently
+Rexburg, Idaho
 
-Standing on the shoulders of giants
+[GitHub](https://github.com/cassandranaife)
 
-### Specialized in
+## Professional Summary
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+Data Science student at Brigham Young University–Idaho
+with a minor in Political Science. Interested in data
+analytics, financial analysis, machine learning, and
+public policy. Passionate about using data to solve
+real-world problems and support informed decision-making.
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+**Brigham Young University–Idaho**
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+Rexburg, Idaho
 
-- Sizar
+- Bachelor of Science in Data Science
+- Minor in Political Science
+- Expected Graduation: Spring 2028
 
-`1667 - death`
-__Trinity College, Cambridge__
+## Technical Skills
 
-- Fellow
+- Programming Languages: Python, SQL
+- Data Analysis: Polars, NumPy, Microsoft Excel
+- Machine Learning: Scikit-learn
+- Data Visualization: Matplotlib, Lets-Plot
+- Database Management: MySQL
+- Version Control: Git and GitHub
+- Database Design and Data Cleaning
 
+## Professional Experience
 
+### Online Scheduling and Recruiting Office
 
-## Awards
+**Brigham Young University–Idaho**
 
-`2012`
-President, *Royal Society*, London, UK
+September 2026 – Present
 
-Associate, *French Academy of Science*, Paris, France
+- Support daily scheduling and recruiting operations.
+- Assist with administrative tasks and record management.
+- Collaborate with team members to coordinate office activities.
 
+### International Services Office Receptionist
 
+**Brigham Young University–Idaho**
 
-## Publications
+- Assisted international students with general inquiries.
+- Supported administrative and front desk operations.
+- Communicated with students from diverse cultural backgrounds.
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+### Computer Science Vodcast Lead
 
-### Journals
+**Brigham Young University–Idaho**
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
+- Collaborated with team members on content production.
+- Supported the development of computer science media content.
+- Assisted with planning and coordinating vodcast activities.
 
-`1669`
-Lectiones opticæ.
+## International Experience
 
-etc. etc. etc.
+### Kennedy-Lugar Youth Exchange and Study (YES) Program
 
-### Patents
+**Vermont, United States**
 
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+- Participated in an international academic and cultural exchange.
+- Developed cross-cultural communication and adaptability skills.
+- Represented Mozambique through cultural exchange.
 
+## Languages
 
-## Occupation
+- Portuguese — Native
+- English — Fluent
+- Spanish — Basic
 
-`1600`
-__Royal Mint__, London
+## Professional Interests
 
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
+- Data Science and Analytics
+- Financial Analytics
+- Data Engineering
+- Machine Learning
+- Public Policy
+- Technology Consulting
